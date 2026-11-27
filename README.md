@@ -46,4 +46,4 @@ Phone: 9552500082
 CHAT ON WHATSAPP
 © Prince Catters. Royal taste, royal service.
 
-Prince Catters – Premium Catering &amp; Online Booking Services. Making Every Event Special with Royal Taste and VIP Service.
+
